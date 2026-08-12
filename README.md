@@ -1,8 +1,8 @@
-# 🎬 Movies History
+#  Movies History
 
 A fully-featured, responsive React application that allows users to search for movies, discover new titles by genre or year, and curate personal watchlists. Built as a showcase of modern frontend capabilities integrated with real-world APIs.
 
-## ✨ Features
+##  Features
 * **Smart Search Engine:** Features a custom-built, typo-tolerant autocomplete search that queries thousands of local movie titles in milliseconds.
 * **True Infinite Scrolling:** Seamlessly fetch and load new movies as you scroll using the `IntersectionObserver` API.
 * **Authentication:** Supports both mock manual login (username/password) and Google OAuth integration via Firebase.
@@ -10,13 +10,13 @@ A fully-featured, responsive React application that allows users to search for m
 * **Dynamic Filtering:** Browse movies instantly by curated genres, release years, or custom roadmaps.
 * **Premium UI/UX:** Built with Bootstrap and Material-UI (MUI), featuring a sleek dark mode aesthetic and responsive layout.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 * **Frontend:** React (Vite)
 * **Styling:** Bootstrap 5, Vanilla CSS, Material-UI (MUI) Icons & Components
 * **Backend / Database:** Firebase (Firestore & Authentication)
 * **External APIs:** OMDB API (Movie Data)
 
-## 📂 File Structure Documentation
+##  File Structure Documentation
 
 ### Core Application
 * **`src/App.jsx`**: The main orchestrator component. It handles routing between the login screen and the main application, passing down necessary state from hooks to the child components.
@@ -41,11 +41,11 @@ A fully-featured, responsive React application that allows users to search for m
 * **`src/loginRules.js`**: Validation logic ensuring new passwords meet security criteria (capitals, numbers, special characters).
 * **`src/firebase.js`**: Firebase configuration and initialization.
 
-## ⚠️ Known Limitations & Future Improvements
+##  Known Limitations & Future Improvements
 * **OMDB API Rate Limits:** The free tier of OMDB restricts usage to 1,000 requests per day. Heavy usage of the infinite scroll feature may cause the app to temporarily stop fetching data if the limit is exhausted.
 * **Local Authentication:** Manual accounts are stored in the browser's `localStorage` rather than a secure backend. Clearing the browser cache will delete manual accounts (Google Auth remains unaffected).
 
-## 🚀 Getting Started
+##  Getting Started
 
 1. Clone the repository
 2. Run `npm install` to install dependencies

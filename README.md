@@ -16,6 +16,13 @@ A full-fledge, responsive React application that allows users to search for movi
 * **Backend / Database:** Firebase (Firestore & Authentication)
 * **External APIs:** OMDB API (Movie Data)
 
+##  Screenshots 
+<img width="1786" height="863" alt="Screenshot 2026-08-13 104305" src="https://github.com/user-attachments/assets/30db9e4e-c74c-4fe7-add2-29145b18ee41" />
+<img width="1876" height="908" alt="Screenshot 2026-08-13 104323" src="https://github.com/user-attachments/assets/e8bb2886-1707-4f3c-a77d-c86d5e94df98" />
+<img width="1368" height="859" alt="Screenshot 2026-08-13 104329" src="https://github.com/user-attachments/assets/3a58c7c2-3390-47e8-8fb3-874b2dfce0c7" />
+
+
+
 ##  File Structure Documentation
 
 ### Core Application

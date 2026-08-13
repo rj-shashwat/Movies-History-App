@@ -1,9 +1,9 @@
 #  Movies History
 
-A fully-featured, responsive React application that allows users to search for movies, discover new titles by genre or year, and curate personal watchlists. Built as a showcase of modern frontend capabilities integrated with real-world APIs.
+A full-fledge, responsive React application that allows users to search for movies, discover new titles by genre or year, and create a personal watchlists. Built as a showcase of modern frontend capabilities, minimal UI integrated with APIs.
 
 ##  Features
-* **Smart Search Engine:** Features a custom-built, typo-tolerant autocomplete search that queries thousands of local movie titles in milliseconds.
+* **Smart Search Engine:** Features a custom-built, typo-autocorrect & autocomplete search that queries thousands of local movie titles in milliseconds.
 * **True Infinite Scrolling:** Seamlessly fetch and load new movies as you scroll using the `IntersectionObserver` API.
 * **Authentication:** Supports both mock manual login (username/password) and Google OAuth integration via Firebase.
 * **Personalized Tracking:** Add movies to your Watchlist or mark them as Watched. Data is persisted securely to Firebase Firestore.
@@ -23,12 +23,12 @@ A fully-featured, responsive React application that allows users to search for m
 * **`src/main.jsx`**: The entry point of the React application.
 
 ### Custom Hooks (Logic & State Management)
-* **`src/hooks/useMovies.js`**: The central nervous system for movie data. Handles fetching from the OMDB API, managing the infinite scroll pagination, shuffling suggestions, and processing search queries.
+* **`src/hooks/useMovies.js`**: Handles fetching from the OMDB API, managing the infinite scroll pagination, shuffling suggestions, and processing search queries.
 * **`src/hooks/useAuth.js`**: Manages user sessions, validating local login credentials against `localStorage`, and interacting with Firebase for Google Authentication.
 * **`src/hooks/useHistory.js`**: Interacts with Firebase Firestore to persist and sync the user's Search History, Watchlist, and Watched lists.
 
 ### Components (UI Elements)
-* **`src/components/LoginArea.jsx`**: The visually striking, Gojo-themed landing page handling user sign-up and login forms.
+* **`src/components/LoginArea.jsx`**: Minimal UI, Spider-Man:themed landing page handling user sign-up and login forms.
 * **`src/components/TopNavBar.jsx`**: The top navigation bar housing the intelligent autocomplete search box and user logout controls.
 * **`src/components/FilterBar.jsx`**: The sticky bar containing quick-access buttons for the Watchlist, Watched movies, Roadmaps, and dropdowns for Genres and Years.
 * **`src/components/MovieArea.jsx`**: The main layout grid that renders lists of movies and manages the hidden "Loading" sentinel for infinite scrolling.
